@@ -1,6 +1,6 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 
-# Giant Ring Oscillator for Tiny Tapeout - 3853 inverters
+# Giant Ring Oscillator for Tiny Tapeout - 5151 inverters
 
 - [Read the documentation for project](docs/info.md)
 

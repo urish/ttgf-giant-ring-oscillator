@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-A giant, configurable ring oscillator with up to 3853 stages. To enable the ring oscillator, connect one of the output pins to the first input pin (`ring_in` / `ui_in[0]`). Each output pin is connected at a different point in the ring oscillator chain, making it possible to create rings of different lengths:
+A giant, configurable ring oscillator with up to 5151 stages. To enable the ring oscillator, connect one of the output pins to the first input pin (`ring_in` / `ui_in[0]`). Each output pin is connected at a different point in the ring oscillator chain, making it possible to create rings of different lengths:
 
 | Pin    | Chain length |
 |--------|--------------|
@@ -26,9 +26,9 @@ A giant, configurable ring oscillator with up to 3853 stages. To enable the ring
 | uio[2] | 1001         |
 | uio[3] | 2001         |
 | uio[4] | 3001         |
-| uio[5] | 3853         |
+| uio[5] | 5151         |
 
-There is also an option to connect the ring oscillator internally, by driving `internal_loopback` high. This will create a ring oscillator with 3853 stages.
+There is also an option to connect the ring oscillator internally, by driving `internal_loopback` high. This will create a ring oscillator with 5151 stages.
 
 ## How to test
 

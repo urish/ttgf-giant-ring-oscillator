@@ -32,8 +32,8 @@ async def test_project(dut):
     await ClockCycles(dut.clk, 1)
 
     # We expect all the inverter outputs to be 1
-    assert dut.uo_out.value == 0xff
-    assert dut.uio_out.value & 0x3f == 0x3f
+    assert int(dut.uo_out.value) == 0xFF
+    assert int(dut.uio_out.value) & 0x3F == 0x3F
 
     # Test for input 1
     dut.ui_in.value = 1
@@ -41,6 +41,6 @@ async def test_project(dut):
     # Wait for one clock cycle to see the result
     await ClockCycles(dut.clk, 1)
 
-    # We expect all the inverter outputs to be 1
-    assert dut.uo_out.value == 0x00
-    assert dut.uio_out.value & 0x3f == 0x00
+    # We expect all the inverter outputs to be 0
+    assert int(dut.uo_out.value) == 0x00
+    assert int(dut.uio_out.value) & 0x3F == 0x00

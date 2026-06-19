@@ -16,7 +16,7 @@ module tt_um_urish_giant_ringosc (
     input  wire       rst_n     // reset_n - low to reset
 );
 
-  parameter CHAIN_LENGTH = 3853;
+  parameter CHAIN_LENGTH = 5151;
 
   wire [CHAIN_LENGTH-1:0] inv_in;
   wire [CHAIN_LENGTH-1:0] inv_out;
