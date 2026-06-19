@@ -41,7 +41,7 @@ module tt_um_urish_giant_ringosc (
   assign uio_out[2] = inv_out[1000];
   assign uio_out[3] = inv_out[2000];
   assign uio_out[4] = inv_out[3000];
-  assign uio_out[5] = inv_out[3852];
+  assign uio_out[5] = inv_out[CHAIN_LENGTH-1];
   assign uio_out[7:6] = 2'b0;
 
   inverter inv[CHAIN_LENGTH-1:0] (
